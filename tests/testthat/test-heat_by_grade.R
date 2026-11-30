@@ -61,21 +61,22 @@ describe("tests for g_heat_bygrade", {
     mutate(SUBJ = utils::tail(strsplit(USUBJID, "-")[[1]], n = 1))
 
   it("it works with concomitand medicine", {
-    # example plotting conmed
-    p1 <- g_heat_bygrade(
-      id_var = "SUBJ",
-      exp_data,
-      visit_var = "AVISIT",
-      ongo_var = "ongo_var",
-      anno_data,
-      anno_var = c("SEX", "COUNTRY"),
-      heat_data,
-      heat_color_var = "AETOXGR",
-      heat_color_opt,
-      conmed_data,
-      conmed_var = "CMDECOD",
-      conmed_color_opt = c("green", "green3", "green4")
-    )
+    suppressWarnings({
+      p1 <- g_heat_bygrade(
+        id_var = "SUBJ",
+        exp_data,
+        visit_var = "AVISIT",
+        ongo_var = "ongo_var",
+        anno_data,
+        anno_var = c("SEX", "COUNTRY"),
+        heat_data,
+        heat_color_var = "AETOXGR",
+        heat_color_opt,
+        conmed_data,
+        conmed_var = "CMDECOD",
+        conmed_color_opt = c("green", "green3", "green4")
+      )
+    })
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 

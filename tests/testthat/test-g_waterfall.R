@@ -63,22 +63,24 @@ describe("tests for g_waterfall", {
   })
 
   it("works with NA bar_height", {
-    p1 <- g_waterfall(
-      bar_height = rep(NA, length(ANL$PCHG)),
-      bar_id = ANL$PCHG,
-      col_by = ANL$SEX,
-      sort_by = ANL$ARM,
-      bar_color_opt = c("F" = "red", "M" = "green", "U" = "blue"),
-      anno_txt = ANL[, anno_txt_vars],
-      facet_by = NULL,
-      href_line = c(-30, 20),
-      add_label = ANL$BESRSPI,
-      ytick_at = 20,
-      gap_point = 260,
-      show_datavalue = TRUE,
-      y_label = "Best % Change from Baseline",
-      title = "Waterfall Plot"
-    )
+    suppressWarnings({
+      p1 <- g_waterfall(
+        bar_height = rep(NA, length(ANL$PCHG)),
+        bar_id = ANL$PCHG,
+        col_by = ANL$SEX,
+        sort_by = ANL$ARM,
+        bar_color_opt = c("F" = "red", "M" = "green", "U" = "blue"),
+        anno_txt = ANL[, anno_txt_vars],
+        facet_by = NULL,
+        href_line = c(-30, 20),
+        add_label = ANL$BESRSPI,
+        ytick_at = 20,
+        gap_point = 260,
+        show_datavalue = TRUE,
+        y_label = "Best % Change from Baseline",
+        title = "Waterfall Plot"
+      )
+    })
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 

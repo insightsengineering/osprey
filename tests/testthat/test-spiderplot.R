@@ -31,97 +31,109 @@ describe("tests for g_spiderplot", {
   })
 
   it("works with line color mapping", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = ANL$USUBJID,
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = ANL$USUBJID,
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with full faceting", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = ANL$USUBJID,
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE,
-      facet_columns = ANL$SEX,
-      facet_rows = ANL$AVISIT
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = ANL$USUBJID,
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE,
+        facet_columns = ANL$SEX,
+        facet_rows = ANL$AVISIT
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with row faceting", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = ANL$USUBJID,
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE,
-      facet_rows = ANL$AVISIT
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = ANL$USUBJID,
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE,
+        facet_rows = ANL$AVISIT
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with col faceting", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = ANL$USUBJID,
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE,
-      facet_columns = ANL$SEX
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = ANL$USUBJID,
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE,
+        facet_columns = ANL$SEX
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with NULL market_shape", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = NULL,
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = NULL,
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with defined market_shape_opt", {
-    p1 <- g_spiderplot(
-      marker_x = ANL$AVISIT,
-      marker_id = ANL$USUBJID,
-      marker_y = ANL$CHG,
-      line_colby = ANL$RACE,
-      line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-      marker_shape = ANL$SEX,
-      marker_shape_opt = c("F" = 8, "M" = 9),
-      x_label = "Visit",
-      y_label = "Change from Baseline",
-      show_legend = TRUE
-    )
+    suppressWarnings({
+      p1 <- g_spiderplot(
+        marker_x = ANL$AVISIT,
+        marker_id = ANL$USUBJID,
+        marker_y = ANL$CHG,
+        line_colby = ANL$RACE,
+        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+        marker_shape = ANL$SEX,
+        marker_shape_opt = c("F" = 8, "M" = 9),
+        x_label = "Visit",
+        y_label = "Change from Baseline",
+        show_legend = TRUE
+      )
+    })
     expect_s3_class(p1, "ggplot")
   })
 

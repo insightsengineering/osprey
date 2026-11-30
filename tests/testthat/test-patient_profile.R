@@ -267,7 +267,7 @@ describe("tests for g_patient_profile", {
     dplyr::mutate(ANRIND = factor(ANRIND, levels = c("LOW", "NORMAL", "HIGH")))
 
   it("works with all domains", {
-    g_patient_profile(
+    p1 <- g_patient_profile(
       ex = list(
         data = ADEX,
         var = ADEX$PARCAT2
@@ -296,10 +296,11 @@ describe("tests for g_patient_profile", {
       xlab = "Study Day",
       title = paste("Patient Profile: ", ADSL$USUBJID)
     )
+    expect_s3_class(p1, "ggplot")
   })
 
-  it("works with only ADEdomain", {
-    g_patient_profile(
+  it("works with only ADE domain", {
+    p1 <- g_patient_profile(
       ex = list(
         data = ADEX,
         var = ADEX$PARCAT2
@@ -316,5 +317,6 @@ describe("tests for g_patient_profile", {
       xlab = "Study Day",
       title = paste("Patient Profile: ", ADSL$USUBJID)
     )
+    expect_s3_class(p1, "ggplot")
   })
 })

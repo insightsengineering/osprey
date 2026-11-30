@@ -36,8 +36,8 @@ describe("test for swimlane", {
       marker_pos = ANL$ADY,
       marker_shape = ANL$AVALC,
       marker_shape_opt = c("CR" = 16, "PR" = 17, "SD" = 18, "PD" = 15, "NE" = 4),
-      marker_color = NULL,
-      marker_color_opt = NULL,
+      marker_color = ANL$PARAMCD,
+      marker_color_opt <- c("OVRINV" = "blue"),
       anno_txt = anno_txt,
       xref_line = c(50, 100),
       xtick_at = waiver(),
@@ -49,6 +49,8 @@ describe("test for swimlane", {
   })
 
   it("works with defined marker_color", {
+    marker_color_opt <- c("OVRINV" = "blue")
+
     p1 <- g_swimlane(
       bar_id = ADSL$USUBJID,
       bar_length = as.integer(ADSL$TRTEDTM - ADSL$TRTSDTM),
@@ -58,8 +60,8 @@ describe("test for swimlane", {
       marker_pos = ANL$ADY,
       marker_shape = ANL$AVALC,
       marker_shape_opt = c("CR" = 16, "PR" = 17, "SD" = 18, "PD" = 15, "NE" = 4),
-      marker_color = rep("blue", length(ANL$ADY)),
-      marker_color_opt = NULL,
+      marker_color = ANL$PARAMCD,
+      marker_color_opt = marker_color_opt,
       anno_txt = anno_txt,
       xref_line = c(50, 100),
       xtick_at = waiver(),

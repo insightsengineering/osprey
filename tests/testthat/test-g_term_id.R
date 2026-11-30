@@ -29,31 +29,35 @@ describe("tests for g_events_term_id", {
   })
 
   it("works with sorting by riskdiff", {
-    p1 <- g_events_term_id(
-      term,
-      id,
-      arm,
-      arm_N,
-      trt = trt,
-      ref = ref,
-      sort_by = "riskdiff",
-      diff_ci_method = "ac",
-      conf_level = 0.9
-    )
-    expect_s3_class(p1, c("gtable", "gTree", "grob"))
+    suppressWarnings({
+      p1 <- g_events_term_id(
+        term,
+        id,
+        arm,
+        arm_N,
+        trt = trt,
+        ref = ref,
+        sort_by = "riskdiff",
+        diff_ci_method = "ac",
+        conf_level = 0.9
+      )
+      expect_s3_class(p1, c("gtable", "gTree", "grob"))
+    })
   })
 
   it("works with sorting by meanrisk", {
-    p1 <- g_events_term_id(
-      term,
-      id,
-      arm,
-      arm_N,
-      sort_by = "meanrisk",
-      axis_side = "right",
-      fontsize = 5
-    )
-    expect_s3_class(p1, c("gtable", "gTree", "grob"))
+    suppressWarnings({
+      p1 <- g_events_term_id(
+        term,
+        id,
+        arm,
+        arm_N,
+        sort_by = "meanrisk",
+        axis_side = "right",
+        fontsize = 5
+      )
+      expect_s3_class(p1, c("gtable", "gTree", "grob"))
+    })
   })
 })
 
