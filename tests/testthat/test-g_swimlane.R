@@ -50,8 +50,6 @@ describe("test for swimlane", {
   })
 
   it("works with defined marker_color", {
-    
-
     p1 <- g_swimlane(
       bar_id = ADSL$USUBJID,
       bar_length = as.integer(ADSL$TRTEDTM - ADSL$TRTSDTM),
