@@ -76,7 +76,7 @@ describe("tests for g_heat_bygrade", {
         conmed_var = "CMDECOD",
         conmed_color_opt = c("green", "green3", "green4")
       )
-    })
+    }, classes = "dplyr_warning_join_relationship_many_to_many")
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 
