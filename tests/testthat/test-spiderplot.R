@@ -26,7 +26,7 @@ describe("tests for g_spiderplot", {
       x_label = "Time (Days)",
       y_label = "Change (%) from Baseline",
       show_legend = TRUE
-    ))
+    ), classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -43,7 +43,7 @@ describe("tests for g_spiderplot", {
         y_label = "Change from Baseline",
         show_legend = TRUE
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -62,7 +62,7 @@ describe("tests for g_spiderplot", {
         facet_columns = ANL$SEX,
         facet_rows = ANL$AVISIT
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -80,7 +80,7 @@ describe("tests for g_spiderplot", {
         show_legend = TRUE,
         facet_rows = ANL$AVISIT
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -98,7 +98,7 @@ describe("tests for g_spiderplot", {
         show_legend = TRUE,
         facet_columns = ANL$SEX
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -115,7 +115,7 @@ describe("tests for g_spiderplot", {
         y_label = "Change from Baseline",
         show_legend = TRUE
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -133,7 +133,7 @@ describe("tests for g_spiderplot", {
         y_label = "Change from Baseline",
         show_legend = TRUE
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -150,7 +150,7 @@ describe("tests for g_spiderplot", {
       x_label = "Time (Days)",
       y_label = "Change (%) from Baseline",
       show_legend = TRUE
-    ))
+    ), classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 
@@ -167,7 +167,7 @@ describe("tests for g_spiderplot", {
       x_label = "Time (Days)",
       y_label = "Change (%) from Baseline",
       show_legend = TRUE
-    ))
+    ), classes = "rlang_warning")
     expect_s3_class(p1, "ggplot")
   })
 })

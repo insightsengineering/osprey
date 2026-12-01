@@ -40,7 +40,7 @@ describe("g_ae_sub produces the expected plot", {
         subgroups_levels = subgroups_levels,
         arm_n = FALSE
       )
-    })
+    }, classes = "lifecycle_warning_deprecated")
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 
@@ -56,7 +56,7 @@ describe("g_ae_sub produces the expected plot", {
         subgroups_levels = subgroups_levels,
         arm_n = TRUE
       )
-    })
+    }, classes = "lifecycle_warning_deprecated")
     expect_s3_class(p2, c("gtable", "gTree", "grob"))
   })
 })

@@ -80,7 +80,7 @@ describe("tests for g_waterfall", {
         y_label = "Best % Change from Baseline",
         title = "Waterfall Plot"
       )
-    })
+    }, classes = "rlang_warning")
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 

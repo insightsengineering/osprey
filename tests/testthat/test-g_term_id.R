@@ -23,7 +23,7 @@ describe("tests for g_events_term_id", {
         arm,
         arm_N
       )
-    })
+    }, classes = "lifecycle_warning_deprecated")
 
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
@@ -42,7 +42,7 @@ describe("tests for g_events_term_id", {
         conf_level = 0.9
       )
       expect_s3_class(p1, c("gtable", "gTree", "grob"))
-    })
+    }, classes = "lifecycle_warning_deprecated")
   })
 
   it("works with sorting by meanrisk", {
@@ -57,7 +57,7 @@ describe("tests for g_events_term_id", {
         fontsize = 5
       )
       expect_s3_class(p1, c("gtable", "gTree", "grob"))
-    })
+    }, classes = "lifecycle_warning_deprecated")
   })
 })
 
