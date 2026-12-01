@@ -3,6 +3,7 @@ describe("test for swimlane", {
   ADRS <- dplyr::filter(rADRS, PARAMCD == "OVRINV")
   ANL <- dplyr::left_join(ADSL, ADRS, by = c("STUDYID", "USUBJID"), multiple = "all")
   anno_txt <- ADSL[, c("ARMCD", "SEX")]
+  marker_color_opt <- c("OVRINV" = "blue")
 
   it("works with default arguments", {
     p1 <- g_swimlane(
@@ -37,7 +38,7 @@ describe("test for swimlane", {
       marker_shape = ANL$AVALC,
       marker_shape_opt = c("CR" = 16, "PR" = 17, "SD" = 18, "PD" = 15, "NE" = 4),
       marker_color = ANL$PARAMCD,
-      marker_color_opt <- c("OVRINV" = "blue"),
+      marker_color_opt = marker_color_opt,
       anno_txt = anno_txt,
       xref_line = c(50, 100),
       xtick_at = waiver(),
@@ -49,7 +50,7 @@ describe("test for swimlane", {
   })
 
   it("works with defined marker_color", {
-    marker_color_opt <- c("OVRINV" = "blue")
+    
 
     p1 <- g_swimlane(
       bar_id = ADSL$USUBJID,
