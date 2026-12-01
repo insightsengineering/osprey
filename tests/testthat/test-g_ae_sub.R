@@ -29,34 +29,40 @@ describe("g_ae_sub produces the expected plot", {
   )
 
   it("With arm_n = FALSE", {
-    suppressWarnings({ # there is a warning due to usage of geom_errorbarh if ggplot
-      p1 <- g_ae_sub(id,
-        arm,
-        arm_sl,
-        subgroups,
-        subgroups_sl,
-        trt = "ARM A",
-        ref = "ARM C",
-        subgroups_levels = subgroups_levels,
-        arm_n = FALSE
-      )
-    }, classes = "lifecycle_warning_deprecated")
+    suppressWarnings(
+      { # there is a warning due to usage of geom_errorbarh if ggplot
+        p1 <- g_ae_sub(id,
+          arm,
+          arm_sl,
+          subgroups,
+          subgroups_sl,
+          trt = "ARM A",
+          ref = "ARM C",
+          subgroups_levels = subgroups_levels,
+          arm_n = FALSE
+        )
+      },
+      classes = "lifecycle_warning_deprecated"
+    )
     expect_s3_class(p1, c("gtable", "gTree", "grob"))
   })
 
   it("With arm_n = TRUE", {
-    suppressWarnings({ # there is a warning due to usage of geom_errorbarh if ggplot
-      p2 <- g_ae_sub(id,
-        arm,
-        arm_sl,
-        subgroups,
-        subgroups_sl,
-        trt = "ARM A",
-        ref = "ARM C",
-        subgroups_levels = subgroups_levels,
-        arm_n = TRUE
-      )
-    }, classes = "lifecycle_warning_deprecated")
+    suppressWarnings(
+      { # there is a warning due to usage of geom_errorbarh if ggplot
+        p2 <- g_ae_sub(id,
+          arm,
+          arm_sl,
+          subgroups,
+          subgroups_sl,
+          trt = "ARM A",
+          ref = "ARM C",
+          subgroups_levels = subgroups_levels,
+          arm_n = TRUE
+        )
+      },
+      classes = "lifecycle_warning_deprecated"
+    )
     expect_s3_class(p2, c("gtable", "gTree", "grob"))
   })
 })

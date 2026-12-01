@@ -31,109 +31,127 @@ describe("tests for g_spiderplot", {
   })
 
   it("works with line color mapping", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = ANL$USUBJID,
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = ANL$USUBJID,
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with full faceting", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = ANL$USUBJID,
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE,
-        facet_columns = ANL$SEX,
-        facet_rows = ANL$AVISIT
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = ANL$USUBJID,
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE,
+          facet_columns = ANL$SEX,
+          facet_rows = ANL$AVISIT
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with row faceting", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = ANL$USUBJID,
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE,
-        facet_rows = ANL$AVISIT
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = ANL$USUBJID,
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE,
+          facet_rows = ANL$AVISIT
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with col faceting", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = ANL$USUBJID,
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE,
-        facet_columns = ANL$SEX
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = ANL$USUBJID,
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE,
+          facet_columns = ANL$SEX
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with NULL market_shape", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = NULL,
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = NULL,
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
   it("works with defined market_shape_opt", {
-    suppressWarnings({
-      p1 <- g_spiderplot(
-        marker_x = ANL$AVISIT,
-        marker_id = ANL$USUBJID,
-        marker_y = ANL$CHG,
-        line_colby = ANL$RACE,
-        line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
-        marker_shape = ANL$SEX,
-        marker_shape_opt = c("F" = 8, "M" = 9),
-        x_label = "Visit",
-        y_label = "Change from Baseline",
-        show_legend = TRUE
-      )
-    }, classes = "rlang_warning")
+    suppressWarnings(
+      {
+        p1 <- g_spiderplot(
+          marker_x = ANL$AVISIT,
+          marker_id = ANL$USUBJID,
+          marker_y = ANL$CHG,
+          line_colby = ANL$RACE,
+          line_color_opt = c("WHITE" = "red", "ASIAN" = "blue"),
+          marker_shape = ANL$SEX,
+          marker_shape_opt = c("F" = 8, "M" = 9),
+          x_label = "Visit",
+          y_label = "Change from Baseline",
+          show_legend = TRUE
+        )
+      },
+      classes = "rlang_warning"
+    )
     expect_s3_class(p1, "ggplot")
   })
 
