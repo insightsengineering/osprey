@@ -21,16 +21,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/insightsengineering/osprey/blob/v0.1.18/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/insightsengineering/osprey/blob/v0.1.19/DESCRIPTION)
 
-Qi N, Kaledkowski D, Liao C, Li L (2025). *osprey: R Package to Create
-TLGs*. R package version 0.1.18,
+Qi N, Kaledkowski D, Liao C, Li L (2026). *osprey: R Package to Create
+TLGs*. R package version 0.1.19,
 <https://insightsengineering.github.io/osprey/>.
 
-    @Manual{,
-      title = {osprey: R Package to Create TLGs},
-      author = {Nina Qi and Dawid Kaledkowski and Chendi Liao and Liming Li},
-      year = {2025},
-      note = {R package version 0.1.18},
-      url = {https://insightsengineering.github.io/osprey/},
-    }
+@Manual{,\
+  title = {osprey: R Package to Create TLGs},\
+  author = {Nina Qi and Dawid Kaledkowski and Chendi Liao and Liming Li},\
+  year = {2026},\
+  note = {R package version 0.1.19},\
+  url = {https://insightsengineering.github.io/osprey/},\
+}

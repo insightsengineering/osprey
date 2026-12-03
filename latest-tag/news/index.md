@@ -1,5 +1,19 @@
 # Changelog
 
+## osprey 0.1.19
+
+#### Fixes
+
+- Fix note about undeclared variable.
+- [`g_butterfly()`](https://insightsengineering.github.io/osprey/reference/g_butterfly.md)
+  now shows the total counts and other label fixes
+  ([\#159](https://github.com/insightsengineering/osprey/issues/159)).
+
+#### Miscellaneous
+
+- Increased R version for using base pipe `|>`
+- Increased package coverage above 90%
+
 ## osprey 0.1.18
 
 - Refactor to keep compatibility with ggplot2 4.0.
