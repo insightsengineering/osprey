@@ -8,6 +8,7 @@
 ### Miscellaneous
 
 * Increased R version for using base pipe `|>`
+* Increased package coverage above 90%
 
 # osprey 0.1.18
 
