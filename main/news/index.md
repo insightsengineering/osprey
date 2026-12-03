@@ -1,6 +1,6 @@
 # Changelog
 
-## osprey 0.1.18.9002
+## osprey 0.1.18.9003
 
 #### Fixes
 
@@ -12,6 +12,7 @@
 #### Miscellaneous
 
 - Increased R version for using base pipe `|>`
+- Increased package coverage above 90%
 
 ## osprey 0.1.18
 
