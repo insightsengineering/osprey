@@ -1,6 +1,6 @@
 # Changelog
 
-## osprey 0.1.18.9003
+## osprey 0.1.19
 
 #### Fixes
 
