@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **Nina Qi**. Author, maintainer.
+- **Nina Qi**. Author.
 
 - **Dawid Kaledkowski**. Author.
 
@@ -17,6 +17,9 @@
 - **Carolyn Zhang**. Contributor.
 
 - **Tina Cho**. Contributor.
+
+- **Lluís Revilla Sancho**. Maintainer.
+  [](https://orcid.org/0000-0001-9747-2570)
 
 ## Citation
 
