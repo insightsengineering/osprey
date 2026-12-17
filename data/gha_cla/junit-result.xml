@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="g_ae_sub" timestamp="2026-12-17T13:41:00Z" hostname="aa045da12a99" tests="2" skipped="0" failures="0" errors="0" time="1.967">
+    <testcase time="1.451" classname="g_ae_sub" name="g_ae_sub_produces_the_expected_plot_With_arm_n_FALSE"/>
+    <testcase time="0.516" classname="g_ae_sub" name="g_ae_sub_produces_the_expected_plot_With_arm_n_TRUE"/>
+  </testsuite>
+  <testsuite name="g_butterfly" timestamp="2026-12-17T13:41:02Z" hostname="aa045da12a99" tests="4" skipped="0" failures="0" errors="0" time="1.719">
+    <testcase time="0.386" classname="g_butterfly" name="tests_for_g_butterfly_works_with_standard_parameters"/>
+    <testcase time="0.417" classname="g_butterfly" name="tests_for_g_butterfly_works_with_alphabetical_sorting"/>
+    <testcase time="0.652" classname="g_butterfly" name="tests_for_g_butterfly_works_with_facet_rows"/>
+    <testcase time="0.264" classname="g_butterfly" name="tests_for_g_butterfly_works_with_left_sorting_and_no_block_color"/>
+  </testsuite>
+  <testsuite name="g_swimlane" timestamp="2026-12-17T13:41:04Z" hostname="aa045da12a99" tests="6" skipped="0" failures="0" errors="0" time="1.279">
+    <testcase time="0.423" classname="g_swimlane" name="test_for_swimlane_works_with_default_arguments"/>
+    <testcase time="0.388" classname="g_swimlane" name="test_for_swimlane_works_without_setting_col_by_or_sort_by"/>
+    <testcase time="0.430000000000001" classname="g_swimlane" name="test_for_swimlane_works_with_defined_marker_color"/>
+    <testcase time="0.0169999999999995" classname="g_swimlane" name="input_validation_tests_for_g_swimlane_fails_if_marker_id_does_not_follow_assumption_on_bar_id"/>
+    <testcase time="0.00800000000000001" classname="g_swimlane" name="input_validation_tests_for_g_swimlane_fails_if_xref_line_is_not_of_the_expected_type"/>
+    <testcase time="0.0129999999999999" classname="g_swimlane" name="input_validation_tests_for_g_swimlane_fails_if_marker_color_does_not_have_the_expected_length"/>
+  </testsuite>
+  <testsuite name="g_term_id" timestamp="2026-12-17T13:41:05Z" hostname="aa045da12a99" tests="4" skipped="0" failures="0" errors="0" time="0.93">
+    <testcase time="0.351" classname="g_term_id" name="tests_for_g_events_term_id_works_with_standard_parameters"/>
+    <testcase time="0.285" classname="g_term_id" name="tests_for_g_events_term_id_works_with_sorting_by_riskdiff"/>
+    <testcase time="0.275" classname="g_term_id" name="tests_for_g_events_term_id_works_with_sorting_by_meanrisk"/>
+    <testcase time="0.0190000000000001" classname="g_term_id" name="tests_for_create_flags_var_works_with_default_arguments"/>
+  </testsuite>
+  <testsuite name="g_waterfall" timestamp="2026-12-17T13:41:06Z" hostname="aa045da12a99" tests="9" skipped="0" failures="0" errors="0" time="3.007">
+    <testcase time="0.391" classname="g_waterfall" name="tests_for_g_waterfall_works_without_bar_colour"/>
+    <testcase time="0.356" classname="g_waterfall" name="tests_for_g_waterfall_works_with_color_bar_opt"/>
+    <testcase time="0.372999999999999" classname="g_waterfall" name="tests_for_g_waterfall_works_with_NA_bar_height"/>
+    <testcase time="0.352" classname="g_waterfall" name="tests_for_g_waterfall_works_with_gap_point_above_bar_height"/>
+    <testcase time="0.374000000000001" classname="g_waterfall" name="tests_for_g_waterfall_works_with_gap_point_below_bar_height"/>
+    <testcase time="0.353" classname="g_waterfall" name="tests_for_g_waterfall_works_without_sorting"/>
+    <testcase time="0.770999999999999" classname="g_waterfall" name="tests_for_g_waterfall_works_without_faceting"/>
+    <testcase time="0.0290000000000017" classname="g_waterfall" name="g_waterfall_input_verification_fails_if_bar_height_or_bad_id_have_wrong_dimensions"/>
+    <testcase time="0.00799999999999912" classname="g_waterfall" name="g_waterfall_input_verification_fails_if_bar_height_or_bad_id_are_NULL"/>
+  </testsuite>
+  <testsuite name="heat_by_grade" timestamp="2026-12-17T13:41:09Z" hostname="aa045da12a99" tests="2" skipped="0" failures="0" errors="0" time="0.814">
+    <testcase time="0.806000000000001" classname="heat_by_grade" name="tests_for_g_heat_bygrade_it_works_with_concomitand_medicine"/>
+    <testcase time="0.00799999999999912" classname="heat_by_grade" name="tests_for_g_heat_bygrade_it_fails_if_data_does_not_meet_assumptions"/>
+  </testsuite>
+  <testsuite name="hy_law" timestamp="2026-12-17T13:41:10Z" hostname="aa045da12a99" tests="1" skipped="0" failures="0" errors="0" time="0.363">
+    <testcase time="0.363000000000001" classname="hy_law" name="tests_for_g_hy_law_works_with_default_arguments"/>
+  </testsuite>
+  <testsuite name="patient_profile" timestamp="2026-12-17T13:41:10Z" hostname="aa045da12a99" tests="7" skipped="0" failures="0" errors="0" time="1.677">
+    <testcase time="0.0869999999999997" classname="patient_profile" name="tests_for_patient_profile_domain_works_with_default_parameters"/>
+    <testcase time="0.0860000000000003" classname="patient_profile" name="tests_for_patient_profile_domain_works_with_the_adverse_event_domain"/>
+    <testcase time="0.0599999999999987" classname="patient_profile" name="tests_for_patient_profile_domain_works_with_tumr_reponse_domain"/>
+    <testcase time="0.0899999999999999" classname="patient_profile" name="tests_for_patient_profile_domain_works_with_concomitant_medicine_domain"/>
+    <testcase time="0.0660000000000007" classname="patient_profile" name="tests_for_patient_profile_domain_works_with_laboratory_domain"/>
+    <testcase time="0.881" classname="patient_profile" name="tests_for_g_patient_profile_works_with_all_domains"/>
+    <testcase time="0.407" classname="patient_profile" name="tests_for_g_patient_profile_works_with_only_ADE_domain"/>
+  </testsuite>
+  <testsuite name="spiderplot" timestamp="2026-12-17T13:41:12Z" hostname="aa045da12a99" tests="11" skipped="0" failures="0" errors="0" time="3.686">
+    <testcase time="0.413" classname="spiderplot" name="tests_for_g_spiderplot_works_with_default_arguments"/>
+    <testcase time="0.311" classname="spiderplot" name="tests_for_g_spiderplot_works_with_line_color_mapping"/>
+    <testcase time="0.596" classname="spiderplot" name="tests_for_g_spiderplot_works_with_full_faceting"/>
+    <testcase time="0.549999999999999" classname="spiderplot" name="tests_for_g_spiderplot_works_with_row_faceting"/>
+    <testcase time="0.377000000000001" classname="spiderplot" name="tests_for_g_spiderplot_works_with_col_faceting"/>
+    <testcase time="0.269" classname="spiderplot" name="tests_for_g_spiderplot_works_with_NULL_market_shape"/>
+    <testcase time="0.296999999999999" classname="spiderplot" name="tests_for_g_spiderplot_works_with_defined_market_shape_opt"/>
+    <testcase time="0.403" classname="spiderplot" name="tests_for_g_spiderplot_works_with_defined_txt_mrkr_all"/>
+    <testcase time="0.428000000000001" classname="spiderplot" name="tests_for_g_spiderplot_works_with_full_defined_datalabel_txt"/>
+    <testcase time="0.0330000000000013" classname="spiderplot" name="input_validation_tests_for_g_spiderplot_fails_if_assumptions_on_marker_x_marker_y_and_marker_id_are_not_valid"/>
+    <testcase time="0.00899999999999679" classname="spiderplot" name="input_validation_tests_for_g_spiderplot_fails_if_assumptions_on_marker_x_marker_y_and_marker_id_are_not_valid"/>
+  </testsuite>
+  <testsuite name="spiderplot_simple" timestamp="2026-12-17T13:41:16Z" hostname="aa045da12a99" tests="1" skipped="0" failures="0" errors="0" time="0.065">
+    <testcase time="0.0650000000000013" classname="spiderplot_simple" name="test_for_spiderplot_simple"/>
+  </testsuite>
+  <testsuite name="stream_filter" timestamp="2026-12-17T13:41:16Z" hostname="aa045da12a99" tests="4" skipped="0" failures="0" errors="0" time="0.034">
+    <testcase time="0.022000000000002" classname="stream_filter" name="test_for_stream_filter"/>
+    <testcase time="0.00499999999999901" classname="stream_filter" name="test_for_stream_filter_index"/>
+    <testcase time="0.00199999999999889" classname="stream_filter" name="test_for_stream_filter_index"/>
+    <testcase time="0.00499999999999901" classname="stream_filter" name="test_for_stream_filter_convwhere"/>
+  </testsuite>
+  <testsuite name="utils" timestamp="2026-12-17T13:41:16Z" hostname="aa045da12a99" tests="5" skipped="0" failures="0" errors="0" time="0.999">
+    <testcase time="0.183" classname="utils" name="Check_as_pdf_to_transform_plots_to_pdf"/>
+    <testcase time="0.475999999999999" classname="utils" name="Check_grobs2pdf_function_to_transform_plots_to_pdf"/>
+    <testcase time="0.225000000000001" classname="utils" name="Check_grobs2pdf_function_to_transform_plots_to_pdf_with_alternative_pagesizes"/>
+    <testcase time="0.0650000000000013" classname="utils" name="Check_grobs2pdf_function_to_transform_plots_to_pdf_with_alternative_pagesizes"/>
+    <testcase time="0.0499999999999972" classname="utils" name="Check_grobs2pdf_function_to_transform_plots_to_pdf_with_alternative_pagesizes"/>
+  </testsuite>
+</testsuites>
